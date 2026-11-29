@@ -8,9 +8,7 @@ $yo = $_SESSION['usuarios'][$_SESSION['login']];
 $mensaje = '';
 $tipo = '';
 
-// Por defecto edita sus propios datos
 $id = $_SESSION['login'];
-// El monitor puede editar a un usuario normal con ?id=N
 if ($yo['rol'] == 'admin' && isset($_GET['id']) && isset($_SESSION['usuarios'][$_GET['id']])) {
     if ($_SESSION['usuarios'][$_GET['id']]['rol'] == 'normal') {
         $id = $_GET['id'];
