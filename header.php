@@ -8,7 +8,7 @@
 </head>
 <body>
 <header class="barra">
-    <span class="logo">GymControl</span>
+     <span class="logo"><a href="index.php">GymControl</a></span>
     <nav>
         <a href="home.php">Inicio</a>
         <?php if ($yo['rol'] == 'admin') { ?>
