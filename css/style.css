@@ -38,7 +38,7 @@ main {
     padding: .75rem 1.5rem;
 }
 
-.barra .logo {
+.barra .logo a {
     font-weight: 700;
     font-size: 1.2rem;
     color: #34d399;
